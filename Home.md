@@ -1,14 +1,13 @@
-# Projektübersicht
+# Projektübersicht Dübendorf Showcase
 
-## Inhalt
-- Konzept
-  - Ideen
-  - Entscheidung
-  - Ideen zu Fotos und Videos
-  - Wireframe
-  - Planung
-- Umsetzung
-- Quellen
+## Autor  
+**Name:** Tihan Morrol  
+**Klasse:** 5IM22a / 3I  
+**Fach:** Prog 2
+
+<br>
+
+---
 
 ## Konzept
 
