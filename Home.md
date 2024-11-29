@@ -70,7 +70,7 @@ Die Punkte pro Kriterium werden addiert. Die Idee mit dem höchsten Gesamtscore 
 - Layout-Entwurf: interaktive Darstellung der Tour durch Dübendorf
 
 ### Planung
-- Schritte zur Umsetzung planen
+Das Dübendorf Showcase Projekt ist eine Hommage an meine Heimatstadt. Ziel ist es, die Vielfalt und Schönheit Dübendorfs digital zu präsentieren – von historischen Orten bis zu modernen Sehenswürdigkeiten. Die Idee zur Gamification entstand aus dem Wunsch, die Website interaktiver und einzigartiger zu gestalten. Durch spielerische Elemente wie Punktesysteme und virtuelle Belohnungen sollen die Nutzer die Stadt nicht nur passiv kennenlernen, sondern aktiv entdecken können. Dieses Konzept macht das Projekt zu einem persönlichen, innovativen Beitrag, um Dübendorf auf eine moderne und ansprechende Weise zu zeigen.
 
 ## Umsetzung
 - Technische Umsetzung der Website
